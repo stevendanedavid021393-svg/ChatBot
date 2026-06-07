@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI ChatBot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="app-container">
+
+        <header class="app-header">
+            <div class="header-left">
+                <span class="logo">&#129302;</span>
+                <h1>AI ChatBot</h1>
+            </div>
+            <div class="mode-badge {{ 'mock' if mock_mode else 'api' }}">
+                {% if mock_mode %}&#9889; Mock Mode ($0){% else %}&#128273; API Mode{% endif %}
+            </div>
+        </header>
+
+        <main class="chat-container" id="chat-container">
+            <div id="messages" class="messages-area">
+
+                <div class="welcome-screen" id="welcome">
+                    <div class="welcome-icon">&#129302;</div>
+                    <h2>How can I help you today?</h2>
+                    <p class="welcome-subtitle">
+                        {% if mock_mode %}
+                        Running in <strong>mock mode</strong> &mdash; no API key needed, no cost.
+                        {% else %}
+                        Connected to <strong>OpenAI gpt-4o-mini</strong>
+                        {% endif %}
+                    </p>
+
+                    <div class="sample-prompts">
+                        <p class="prompts-label">Try one of these sample prompts:</p>
+                        <div class="prompt-grid">
+                            <button class="prompt-btn" onclick="sendSamplePrompt(this)">
+                                <span class="prompt-icon">&#9883;&#65039;</span>
+                                <span class="prompt-text">Explain quantum computing in simple terms</span>
+                            </button>
+                            <button class="prompt-btn" onclick="sendSamplePrompt(this)">
+                                <span class="prompt-icon">&#9997;&#65039;</span>
+                                <span class="prompt-text">Write a short poem about the ocean</span>
+                            </button>
+                            <button class="prompt-btn" onclick="sendSamplePrompt(this)">
+                                <span class="prompt-icon">&#127760;</span>
+                                <span class="prompt-text">What are the best practices for REST API design?</span>
+                            </button>
+                            <button class="prompt-btn" onclick="sendSamplePrompt(this)">
+                                <span class="prompt-icon">&#128260;</span>
+                                <span class="prompt-text">Help me understand recursion</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <footer class="input-area">
+            <div class="input-wrapper">
+                <textarea
+                    id="user-input"
+                    placeholder="Message AI ChatBot..."
+                    rows="1"
+                    onkeydown="handleKeyDown(event)"
+                    oninput="autoResize(this)"
+                ></textarea>
+                <button id="send-btn" onclick="sendMessage()" title="Send (Enter)">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                    </svg>
+                </button>
+            </div>
+            <p class="input-hint">
+                <kbd>Enter</kbd> to send &nbsp;&middot;&nbsp; <kbd>Shift+Enter</kbd> for new line
+            </p>
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

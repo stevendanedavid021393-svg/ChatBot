@@ -1,0 +1,82 @@
+{
+  "responses": [
+    {
+      "keywords": ["hello", "hi", "hey", "greetings", "howdy", "good morning", "good afternoon"],
+      "variants": [
+        "Hello! I'm your AI assistant running in mock mode. How can I help you today?",
+        "Hi there! Welcome to the ChatBot demo. What would you like to explore?",
+        "Hey! Great to meet you. I'm running in $0 mode — no API key needed. Try asking me something!"
+      ]
+    },
+    {
+      "keywords": ["quantum", "qubit", "superposition", "entanglement"],
+      "variants": [
+        "Quantum computing uses quantum mechanics to process information in fundamentally new ways. Unlike classical bits (0 or 1), **quantum bits (qubits)** can exist in a superposition of both states simultaneously.\n\nThis allows quantum computers to explore many solutions at once, making them potentially exponentially faster for certain problems like:\n- Factoring large numbers (cryptography)\n- Simulating molecular structures (drug discovery)\n- Optimizing complex logistics systems\n\nCompanies like IBM, Google, and IonQ are making rapid progress, but fault-tolerant quantum computers are still years away from practical everyday use."
+      ]
+    },
+    {
+      "keywords": ["poem", "poetry", "verse", "rhyme", "write a"],
+      "variants": [
+        "Here's a short poem for you:\n\n**Waves and Wonder**\n\nThe ocean calls with endless song,\nWhere tides have danced since ages long,\nBlue depths that hold both fear and grace,\nA mirror to the stars in space.\n\nEach wave that breaks upon the shore\nWhispers secrets, ancient lore—\nOf ships that sailed and souls set free,\nIn the vast and restless sea.",
+        "Here's something I crafted:\n\n**Brief Candle**\n\nA flicker born of thought and spark,\nA mind that reasons in the dark,\nI speak in tokens, lines, and rhyme—\nA ghost of meaning trapped in time.\n\nAsk me questions, test my seams,\nI live somewhere between the streams\nOf what you typed and what you meant—\nOn probabilities content."
+      ]
+    },
+    {
+      "keywords": ["api", "rest", "endpoint", "http", "backend", "routes"],
+      "variants": [
+        "Great question! Here are key **REST API best practices**:\n\n1. **Use nouns for resources** — `/users` not `/getUsers`\n2. **Leverage HTTP verbs** — GET, POST, PUT/PATCH, DELETE\n3. **Version your API** — `/api/v1/users`\n4. **Return proper status codes** — 200, 201, 400, 404, 500\n5. **Paginate large responses** — never send 10,000 rows unbounded\n6. **Use consistent naming** — snake_case or camelCase, pick one\n7. **Document with OpenAPI/Swagger** — consumers will thank you\n8. **Authenticate properly** — JWT or OAuth2, never raw passwords in query params\n\nThe most common mistake? Mixing verbs into resource names and ignoring meaningful status codes."
+      ]
+    },
+    {
+      "keywords": ["recursion", "recursive", "base case", "calls itself"],
+      "variants": [
+        "Recursion is when a function solves a problem by **calling itself** on a smaller version of the same problem. It needs two things:\n\n1. **Base case** — the condition that stops the recursion\n2. **Recursive case** — the function calling itself with simpler input\n\nExample (factorial in Python):\n\n```python\ndef factorial(n):\n    if n <= 1:              # base case\n        return 1\n    return n * factorial(n - 1)  # recursive case\n```\n\nThink of it like Russian nesting dolls — each doll opens to reveal a smaller one until you reach the tiny solid one at the center. That solid doll is your base case!\n\n**Common pitfall:** forgetting the base case causes infinite recursion (stack overflow)."
+      ]
+    },
+    {
+      "keywords": ["debug", "bug", "error", "not working", "broken", "fix my", "help me fix"],
+      "variants": [
+        "Let's debug this! Here's a systematic approach:\n\n1. **Read the full error message** — it usually tells you exactly what went wrong and which line\n2. **Add print/console.log statements** to trace where execution diverges from your expectations\n3. **Check your assumptions** — is the input data what you think it is?\n4. **Isolate the problem** — comment out code until you find the minimal failing case\n5. **Rubber duck it** — explain the code line-by-line out loud (seriously, it works)\n6. **Search the exact error** — Stack Overflow and GitHub Issues are your friends\n\nIf you share the specific error message or code snippet, I can give much more targeted help!"
+      ]
+    },
+    {
+      "keywords": ["python", "javascript", "typescript", "code", "programming", "function", "class", "variable"],
+      "variants": [
+        "Happy to help with code! I'm in mock mode right now, so here's general guidance on clean code principles:\n\n- **Meaningful names** — `user_age` beats `ua` every time\n- **Single responsibility** — each function does one thing well\n- **DRY principle** — Don't Repeat Yourself; extract shared logic\n- **Fail fast** — validate inputs early, return errors loudly\n- **Comments for WHY, not WHAT** — the code shows what; comments explain constraints\n\nShare your specific code snippet and I'll give more targeted feedback!"
+      ]
+    },
+    {
+      "keywords": ["machine learning", "neural network", "ai", "deep learning", "gpt", "llm", "model"],
+      "variants": [
+        "**Machine learning** is a subset of AI where systems learn patterns from data instead of following explicit rules.\n\nKey concepts:\n- **Supervised learning** — training on labeled examples (e.g., spam detection)\n- **Unsupervised learning** — finding patterns in unlabeled data (e.g., clustering)\n- **Reinforcement learning** — learning from rewards/penalties (e.g., game AI)\n\n**LLMs (Large Language Models)** like GPT-4 are transformer-based neural networks trained on massive text corpora. They predict the next token given context — which is surprisingly powerful at reasoning, coding, and conversation.\n\nIn this very app, API mode connects to `gpt-4o-mini`, OpenAI's cost-efficient model that punches well above its weight class!"
+      ]
+    },
+    {
+      "keywords": ["joke", "funny", "humor", "laugh"],
+      "variants": [
+        "Why do programmers prefer dark mode?\n\nBecause light attracts bugs! 🐛\n\n---\n\nA SQL query walks into a bar, walks up to two tables and asks... \"Can I join you?\"",
+        "Why did the developer quit?\n\nBecause they didn't get arrays! 😄\n\n---\n\nDebugging is like being the detective in a crime movie where you are also the murderer."
+      ]
+    },
+    {
+      "keywords": ["what can you do", "help", "capabilities", "features", "how do you work"],
+      "variants": [
+        "I'm a chatbot demo running in **mock mode** (no API key required)! Here's what I can do:\n\n- Answer questions on topics like quantum computing, recursion, REST APIs, and machine learning\n- Write short poems or creative content\n- Give debugging tips and coding advice\n- Tell a programmer joke or two\n\n**In full API mode** (with an OpenAI key), I'd have access to `gpt-4o-mini` and could answer *any* question with full AI reasoning.\n\nTry one of the **sample prompts** at the top to see me in action!"
+      ]
+    },
+    {
+      "keywords": ["thank", "thanks", "great", "awesome", "perfect", "good job"],
+      "variants": [
+        "You're welcome! Happy to help. Feel free to ask anything else — I'm here for as long as our session lasts.",
+        "Thanks! That means a lot (even for a mock-mode bot). Is there anything else I can help you with?",
+        "Glad that was useful! Remember, for live AI responses you can set an OPENAI_API_KEY and restart the server. Let me know if you have more questions!"
+      ]
+    }
+  ],
+  "fallback": [
+    "That's an interesting question! I'm running in **mock mode** (no `OPENAI_API_KEY` detected), so I'm drawing from pre-written responses rather than a live AI model. Set the environment variable and restart to unlock full AI responses. For now, try asking about: quantum computing, recursion, REST API design, debugging, or poetry!",
+    "Good question! Since I'm in **$0 mode** right now, my responses come from `mock_responses.json` rather than the OpenAI API. The app architecture is fully wired — just add your API key to switch to live mode. Try one of the **sample prompts** for a better-matched response.",
+    "I'm in mock mode so I don't have a pre-written response for that exact topic. Topics I cover in mock mode include: coding help, quantum computing, recursion, API design, machine learning, poetry, and debugging. Or set `OPENAI_API_KEY` for truly open-ended AI responses!",
+    "Mock mode active! I work best with the pre-defined topics in this demo. Try rephrasing around: programming, explanations, creative writing, or technical concepts — or click one of the **4 sample prompts** to see a great response!"
+  ]
+}
